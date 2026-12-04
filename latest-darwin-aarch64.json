@@ -1,9 +1,9 @@
 {
-  "version": "1.0.14",
+  "version": "1.1.0",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/LeandroDettmer/FiveDollars/releases/download/v1.0.14/FiveDollars.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSS8ya0FZZ3ZyTCtMTktxbHdBZkhQUWdSRDlMakVjU1NMVGpBc0ZacVZNb0tnQm50N2habEdjVlpxSm9yMWxvMnpaUzU5d1pZUkFNM2pYQTdpR2JNSTA4WTdxbTNpeHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0ODYxNTAwCWZpbGU6Rml2ZURvbGxhcnMuYXBwLnRhci5negppQWV0N2VodzdVc3hMditiM0Rnd0VYVkhZNEdFRDMvckdnMDhCdkNsZ3NiUW1qY0ZBb1c0MTQ2aEh1LzEyMEk5bGlqZnlsOW1jUS8rV0lvQXlDM0NBUT09Cg=="
+      "url": "https://github.com/LeandroDettmer/FiveDollars/releases/download/v1.1.0/FiveDollars.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSS8ya0FZZ3ZyTHlJaEI4aTYxM242TXlLNmIwbGU5MUQ4dUlXTi91N1VwQ0hFR0o1VFlJRTkrMzAzQVZoMEhhZWxJM1lXTmlCWlBqWW9paEM5WVBzWnhvS0ZVL1hhL1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk1OTgyCWZpbGU6Rml2ZURvbGxhcnMuYXBwLnRhci5negpqekYrZDRyYzlaT21nNkRPcXVQWG16aHZzcUkrVkltOUdIM0ptdXdYeFNCTkE0ZitnS1J6SEF5S1cxUzM2b2Vnc2ZpSmJ1K3dMRU9lY2NRUHlEU0NBUT09Cg=="
     }
   }
 }
