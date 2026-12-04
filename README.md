@@ -1,92 +1,129 @@
 <div align="center">
 
-<br />
+<img src="app-icon.png" alt="FiveDollars" width="96" />
 
-# HTTP · SQL · AI agents. One window, fully local.
+# FiveDollars
 
-**A free, privacy-first alternative to Postman and Insomnia, with a SQL client and a
-cockpit for your coding agents built in.** No account, no proxy, no cloud.
-Native on macOS, Windows, and Linux. Also in the browser and inside VS Code.
+**HTTP · SQL · Redis · AI agents. One window, fully local.**
 
-<br />
+A free, privacy-first API client with a database client and a cockpit for your
+coding agents built in. No account, no proxy, no cloud.
 
-[![Latest release](https://img.shields.io/github/v/release/LeandroDettmer/FiveDollars?label=desktop&color=2d2d30&labelColor=3c3c3c)](https://github.com/LeandroDettmer/FiveDollars/releases/latest)
-[![VS Marketplace](https://img.shields.io/visual-studio-marketplace/v/LeandroDettmer.fivedollars?label=VS%20Marketplace&color=2d2d30&labelColor=3c3c3c)](https://marketplace.visualstudio.com/items?itemName=LeandroDettmer.fivedollars)
-[![Open VSX](https://img.shields.io/open-vsx/v/LeandroDettmer/fivedollars?label=Open%20VSX&color=2d2d30&labelColor=3c3c3c)](https://open-vsx.org/extension/LeandroDettmer/fivedollars)
-[![npm — fivedollars-mcp](https://img.shields.io/npm/v/fivedollars-mcp?label=npm%20fivedollars-mcp&color=2d2d30&labelColor=3c3c3c)](https://www.npmjs.com/package/fivedollars-mcp)
-[![GitHub stars](https://img.shields.io/github/stars/LeandroDettmer/FiveDollars?style=flat&color=2d2d30&labelColor=3c3c3c)](https://github.com/LeandroDettmer/FiveDollars)
+[![Latest release](https://img.shields.io/github/v/release/LeandroDettmer/FiveDollars?label=release&color=10b981&labelColor=0d1117)](https://github.com/LeandroDettmer/FiveDollars/releases/latest)
+[![Platforms](https://img.shields.io/badge/platforms-macOS%20·%20Windows%20·%20Linux%20·%20Web-2d2d30?labelColor=0d1117)](https://fivedollars.dev/install)
+[![Downloads](https://img.shields.io/github/downloads/LeandroDettmer/FiveDollars/total?color=2d2d30&labelColor=0d1117)](https://github.com/LeandroDettmer/FiveDollars/releases/latest)
+[![VS Marketplace](https://img.shields.io/visual-studio-marketplace/v/LeandroDettmer.fivedollars?label=VS%20Code&color=2d2d30&labelColor=0d1117)](https://marketplace.visualstudio.com/items?itemName=LeandroDettmer.fivedollars)
+[![npm](https://img.shields.io/npm/v/fivedollars-mcp?label=MCP&color=2d2d30&labelColor=0d1117)](https://www.npmjs.com/package/fivedollars-mcp)
 
-<br />
-
-<a href="https://fivedollars.dev/install"><img src="https://img.shields.io/badge/⬇%20%20Download%20for%20desktop-macOS%20·%20Windows%20·%20Linux-1f6feb?style=for-the-badge&labelColor=0d1117" alt="Download for desktop" /></a>
+<a href="https://github.com/LeandroDettmer/FiveDollars/releases/latest"><img src="https://img.shields.io/badge/⬇%20Download-latest%20release-10b981?style=for-the-badge&labelColor=0d1117" alt="Download the latest release" /></a>
 &nbsp;
-<a href="https://app.fivedollars.dev"><img src="https://img.shields.io/badge/▶%20%20Open%20the%20web%20app-no%20install-2d2d30?style=for-the-badge&labelColor=0d1117" alt="Open the web app" /></a>
+<a href="https://app.fivedollars.dev"><img src="https://img.shields.io/badge/▶%20Web%20app-no%20install-2d2d30?style=for-the-badge&labelColor=0d1117" alt="Open the web app" /></a>
 
-<br /><br />
-
-[**Docs**](https://fivedollars.dev/docs) · [**Website**](https://fivedollars.dev) · [**VS Code extension**](https://marketplace.visualstudio.com/items?itemName=LeandroDettmer.fivedollars) · [**Releases**](https://github.com/LeandroDettmer/FiveDollars/releases) · [**Report an issue**](https://github.com/LeandroDettmer/FiveDollars/issues)
+[Website](https://fivedollars.dev/en) · [Docs](https://fivedollars.dev/en/docs) · [Releases](https://github.com/LeandroDettmer/FiveDollars/releases/latest) · [Report an issue](https://github.com/LeandroDettmer/FiveDollars/issues)
 
 **English** · [Português (Brasil)](README.pt-BR.md)
 
+<br />
+
+<img src="assets/readme/api-client.gif" alt="FiveDollars API client: collection tree, WebSocket, SSE and MQTT messages streaming in" width="900" />
+
 </div>
 
 <br />
 
-<!-- Main app screenshot. Ideal capture: 16:10 window (~1600×1000) showing a request
-     with a response, plus the SQL or FiveCoding tab visible in the tab bar. -->
-<div align="center">
-  <img src="screenshots/app.png" alt="FiveDollars: request editor with a live response" width="900" />
-</div>
+## Why FiveDollars
+
+|  |  |
+|---|---|
+| 🆓 **Free** | No account, no trial, no seat pricing. |
+| 🔒 **Local-first** | Collections, environments and tokens live on your disk. Requests go straight to the target, no proxy. |
+| 🤖 **AI on your terms** | AI features run through the `claude`, `codex` or `gemini` CLI already on your machine. No API key, nothing routed through us. |
+| 📦 **Migrate in minutes** | Import Postman, Insomnia, OpenAPI, HAR, cURL and Hoppscotch. |
+| 🖥️ **Everywhere** | Native desktop (Tauri + Rust), browser app and a VS Code / Cursor extension, one workspace format. |
 
 <br />
 
-## Three tools in one window
+## 🌐 API client
+
+REST, GraphQL, **WebSocket, SSE and MQTT** as first-class request types. Twelve
+auth schemes (OAuth 1/2, AWS SigV4, Digest, NTLM, JWT…) defined once on a folder
+and inherited below. Split view, multiple windows and a command palette.
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-### 🌐 HTTP client
+**Environments & variables**
 
-**The everyday API client, without the account.**
+`{{baseUrl}}` and `{{token}}` anywhere: URL, headers, body, auth. Color-tagged
+environments keep staging and production apart.
 
-- REST, GraphQL, **WebSocket, SSE, MQTT**
-- 12 auth schemes, inherited down folders
-- Environments, scripts, codeless tests
-- Runner, schedules, executable diagram canvas
-- Import Postman, Insomnia, OpenAPI, HAR, cURL
+<img src="assets/readme/environments.gif" alt="Environment variables resolving in a request" width="100%" />
 
-[Details ↓](#http-client)
+[Docs →](https://fivedollars.dev/en/docs/environment-variables)
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-### 🗄️ SQL client
+**Scripts & tests**
 
-**Query the database behind the request.**
+Sandboxed JavaScript before or after a request, plus codeless assertions and
+contract-drift checks.
 
-- PostgreSQL, MySQL, SQLite, SQL Server
-- Dialect-aware autocomplete, `EXPLAIN` as a graph
-- Edit results like a spreadsheet, commit when ready
-- Guard rails for `DELETE`/`UPDATE` without `WHERE`
-- Saved in your collection, passwords in the keychain
+<img src="assets/readme/scripts.gif" alt="Pre-request and post-response scripts" width="100%" />
 
-[Details ↓](#sql-client)
+[Docs →](https://fivedollars.dev/en/docs/pre-post-request-scripts)
 
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### 🤖 FiveCoding
+**Runner**
 
-**A cockpit for your coding agents.**
+Run a folder in sequence or in parallel, with delays, iterations or one run per
+row of a JSON file. Keeps going in the background.
 
-- Up to 9 real terminals: Claude Code, Codex, Gemini CLI
-- Each agent on its own git worktree
-- A maestro Claude dispatches scouts via MCP
-- Sessions resume after restart, scrollback included
-- Live token meter and per-pane `git diff`
+<img src="assets/readme/runner.gif" alt="Collection runner progress" width="100%" />
 
-[Details ↓](#fivecoding)
+[Docs →](https://fivedollars.dev/en/docs/run-collection-runner)
+
+</td>
+<td width="50%" valign="top">
+
+**Executable diagrams**
+
+Wire requests, SQL queries and agents on a canvas, pass values between steps and
+run the whole flow.
+
+<img src="assets/readme/diagram.gif" alt="Diagram canvas running a chain of requests" width="100%" />
+
+[Docs →](https://fivedollars.dev/en/docs/request-flow-diagram)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Import anything**
+
+Postman v2.1, Insomnia, OpenAPI / Swagger, HAR, cURL and Hoppscotch. Export back
+to Postman.
+
+<img src="assets/readme/import.gif" alt="Importing Postman and Insomnia collections" width="100%" />
+
+[Docs →](https://fivedollars.dev/en/docs/import-postman-collection)
+
+</td>
+<td width="50%" valign="top">
+
+**Also in the box**
+
+- Schedules ("every 30 minutes", "at 09:00")
+- Git sync to your own repo, or end-to-end encrypted sync
+- Share a collection through GitHub
+- Mock-data helpers and private variables
+- Generated Markdown docs for a collection
 
 </td>
 </tr>
@@ -94,289 +131,158 @@ Native on macOS, Windows, and Linux. Also in the browser and inside VS Code.
 
 <br />
 
-## Why FiveDollars
+## 🗄️ Database clients
 
-| | |
-|---|---|
-| 🆓 **Free** | The core client is free on desktop and web. No account, no trial, no seat pricing. |
-| 🔒 **Local-first** | Collections, environments, and tokens live on your disk. Works offline. Requests go straight to the target, no proxy. |
-| 🖥️ **Everywhere** | Native desktop (Tauri + Rust), browser app, and a VS Code / Cursor extension share one workspace format. |
-| 🤝 **AI on your terms** | AI features shell out to the `claude`, `codex`, or `gemini` CLI already on your machine. No API key, nothing routed through us. |
-| 📦 **Migrate in minutes** | Import Postman, Insomnia, OpenAPI, HAR, cURL, and Hoppscotch. Export back to Postman v2.1. |
-| 🔁 **Git-native sync** | Your workspace is a JSON file in your own repo. Pull requests become the review channel for API changes. |
+<sub>Beta · desktop only</sub>
+
+**SQL** for PostgreSQL, MySQL, SQLite and SQL Server: schema-aware autocomplete,
+`EXPLAIN` as a graph, edit result cells like a spreadsheet and commit when ready,
+guard rails for `DELETE`/`UPDATE` without `WHERE`.
+
+<div align="center">
+<img src="assets/readme/sql-client.gif" alt="SQL client: schema tree, query editor and results grid" width="900" />
+</div>
+
+**Redis** with password, ACL user and TLS: browse keys with paginated `SCAN` as a
+list or a namespace tree, open values by type (hash, list, set, zset, stream,
+RedisJSON) with live TTL, and a console with autocomplete. Dangerous commands ask
+first, and production connections can be read-only.
+
+<div align="center">
+<img src="assets/readme/redis-client.gif" alt="Redis key browser showing a hash value" width="640" />
+</div>
+
+Both save the whole tab as one node in your collection. Passwords stay in the
+app's secret store, never in the workspace file.
+[SQL docs →](https://fivedollars.dev/en/docs/sql-client)
 
 <br />
 
-## Get started
+## 🤖 FiveCoding: a cockpit for your coding agents
 
-| Platform | Install |
+<sub>Beta · desktop only</sub>
+
+Up to **9 real terminals** side by side running Claude Code, Codex, Gemini CLI or
+any command. A **maestro** Claude opens the other panes, dispatches tasks to
+scouts and collects their reports through a local MCP.
+
+<div align="center">
+<img src="assets/readme/fivecoding.gif" alt="FiveCoding cockpit: maestro dispatching scouts, live token meter and git changes" width="900" />
+</div>
+
+- **Real PTYs.** The agent's own TUI, shortcuts, `/commands` and colors.
+- **Isolated worktrees.** Several agents on one repo, each on its own branch.
+- **Sessions come back.** Reopen the app and every pane resumes, scrollback included.
+- **Live token meter** and each pane's `git diff` next to the terminal that made it.
+- **Saved in your collection.** Reopen the same cockpit in one click.
+
+[FiveCoding docs →](https://fivedollars.dev/en/docs/fivecoding-agent-cockpit)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ⌚ Five Watch
+
+A small floating window on the edge of your screen, visible even when the app is
+in the background. One ring per agent shows how much of the usage limit is gone,
+and it pulses when an agent is waiting for your answer.
+
+<img src="assets/readme/five-watch.gif" alt="Five Watch usage rings and detail card" width="100%" />
+
+</td>
+<td width="50%" valign="top">
+
+### 📱 Phone access
+
+Turn on the LAN server, scan the QR code and follow the cockpit from your phone
+on the same Wi-Fi: watch and type into panes, and browse and send your requests.
+Off by default, token-protected.
+
+<img src="assets/readme/phone-access.gif" alt="Phone mirroring the cockpit and sending a request" width="100%" />
+
+</td>
+</tr>
+</table>
+
+<br />
+
+## 🎙️ Voice assistant
+
+<sub>Opt-in · macOS and Windows</sub>
+
+Hold `⌘⇧M` (`Ctrl+Shift+M` on Windows) and say what you want: "switch to staging"
+or "translate table". Speech recognition runs **on your
+device**. Every change goes through the same actions as the command palette, with
+undo. The guide points at the next button in other apps, one step at a time, and
+never clicks for you.
+
+<table>
+<tr>
+<td width="50%"><img src="assets/readme/voice-assistant.gif" alt="Voice command switching the active environment" width="100%" /></td>
+<td width="50%"><img src="assets/readme/voice-guide.gif" alt="Voice guide pointing at a menu in another app" width="100%" /></td>
+</tr>
+</table>
+
+[Voice assistant docs →](https://fivedollars.dev/en/docs/voice-assistant)
+
+<br />
+
+## 🔌 MCP server
+
+`fivedollars-mcp` lets Claude, Cursor and other assistants read and run your saved
+requests, import specs, scan a repo's routes into a collection and drive the
+FiveCoding cockpit. Anything an assistant creates lands in an **MCP inbox** for
+you to approve first.
+
+```json
+{
+  "mcpServers": {
+    "fivedollars": { "command": "npx", "args": ["-y", "fivedollars-mcp"] }
+  }
+}
+```
+
+[MCP docs →](https://fivedollars.dev/en/docs/use-with-claude-cursor-mcp)
+
+<br />
+
+## ⬇️ Install
+
+| Platform | How |
 |---|---|
-| **macOS** | Download the `.dmg` from [fivedollars.dev/install](https://fivedollars.dev/install) |
-| **Windows** | Download the `.exe` installer from [fivedollars.dev/install](https://fivedollars.dev/install) |
-| **Linux** | `.AppImage` or `.deb` from [GitHub Releases](https://github.com/LeandroDettmer/FiveDollars/releases/latest) |
+| **macOS** | `.dmg` from [the latest release](https://github.com/LeandroDettmer/FiveDollars/releases/latest) or [fivedollars.dev/install](https://fivedollars.dev/install) |
+| **Windows** | `.exe` installer from [the latest release](https://github.com/LeandroDettmer/FiveDollars/releases/latest) |
+| **Linux** | `.AppImage` or `.deb` from [the latest release](https://github.com/LeandroDettmer/FiveDollars/releases/latest) |
 | **Browser** | [app.fivedollars.dev](https://app.fivedollars.dev), nothing to install |
 | **VS Code / Cursor** | `code --install-extension LeandroDettmer.fivedollars` |
-| **MCP for AI assistants** | `npx -y fivedollars-mcp` (see [MCP server](#mcp-server)) |
 
-> **Beta and desktop-only:** the SQL client, FiveCoding, in-app AI, and login
-> capture. They are hidden in the web app and in the VS Code extension.
-
-<br />
-
----
-
-## HTTP client
-
-**Methods:** GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, CONNECT, TRACE, plus
-**WebSocket, SSE, and MQTT** as first-class request types.
-
-**Bodies and params:** headers, query params, path params, JSON, form data,
-URL-encoded, raw, binary, GraphQL. Attach a file inline from a JSON body by
-typing `{key}`; the Base64 payload is substituted only at send time.
-
-**Auth:** Basic, Bearer, API key, JWT, Digest, OAuth 1.0, OAuth 2.0, Hawk, AWS
-SigV4, NTLM, Akamai EdgeGrid, and ASAP, plus `inherit`, so a folder or collection
-defines auth once and every request below picks it up. OAuth 2.0 takes a pasted
-token; there is no built-in grant flow yet.
-
-**Workspace:** drag a tab to the right for a VS Code-like split view, open several
-windows on the same workspace, and reach everything from the command palette.
+The app updates itself. The SQL and Redis clients, FiveCoding, Five Watch, the
+voice assistant and in-app AI are desktop-only.
 
 <details>
-<summary><b>Collections, environments, runner, scripts, diagrams, schedules, sync</b></summary>
+<summary><b>Troubleshooting</b></summary>
 
 <br />
 
-### Collections & import
-
-Organize requests into folders and collections, drag to reorder or move between
-collections, nest folders, and run an entire folder at once.
-
-Imports: **Postman Collection v2.1**, **Insomnia** (JSON and YAML),
-**OpenAPI / Swagger**, **HAR**, **cURL**, and **Hoppscotch**. Exports back to
-Postman v2.1, and generates Markdown documentation from a collection.
-
-### Environments
-
-Define variables once and reuse them anywhere:
-
-```txt
-{{baseUrl}}
-{{token}}
-```
-
-Usable in URLs, headers, query params, bodies, and auth fields. Each environment
-carries a color tag so local, staging, and production stay visually distinct.
-Mock-data helpers autocomplete as you type, and collection-scoped private
-variables keep secrets out of the shared workspace.
-
-### Runner
-
-Run a folder of requests sequentially or in parallel, with delays, across
-multiple iterations, or **data-driven from a JSON file** (one run per row,
-retrying only the rows that failed). Runs continue in the background while you
-switch workspaces.
-
-### Scripts & tests
-
-Sandboxed JavaScript before or after a request to refresh tokens, store
-variables, parse responses, or chain calls.
-
-```js
-const { token } = fv.response.json();
-fv.environment.set("token", token);
-```
-
-APIs include `fv.environment`, `fv.collectionVariables`, and `fv.response.json()`.
-
-Prefer no code? **Codeless tests** build assertions from a field, an operator, and
-an expected value. **Contract drift** flags a response that no longer matches the
-shape the request used to return.
-
-### Diagram canvas
-
-Wire a flow together visually and execute it.
-
-| Node | What it does |
+| Issue | Fix |
 |---|---|
-| Request | Runs an HTTP request; its response feeds the next node |
-| SQL | Runs a query against a saved connection |
-| Data list | Iterates a list with for-each |
-| Login capture | Opens an embedded browser, you log in, the token is extracted |
-| Agent | Dispatches a FiveCoding agent and waits for its report |
-
-Extract variables with wildcard paths, branch with if/else, and keep inline notes,
-all saved inside the collection. Agent steps run **sequentially**, even when drawn
-in parallel.
-
-### Schedules
-
-Schedule a request or a whole Runner sequence at a fixed time or on an interval
-("every 30 minutes", "at 09:00"). Schedules run **while the app is open**; there
-is no daemon and nothing runs in our cloud.
-
-### Git & sync
-
-- **Git sync.** Sync a workspace with your own GitHub repository, stored at
-  `.fivedollars/workspace.json`. Pull, commit, and switch branches.
-- **Encrypted sync via the GitHub API.** End-to-end encrypted (Argon2id →
-  AES-256-GCM), works without git installed, including from mobile Safari.
-- **Pair Device.** Move a workspace to another device by scanning a QR code. The
-  key travels in the URL fragment and never reaches GitHub.
+| macOS says the app is damaged | `xattr -cr /Applications/FiveDollars.app` |
+| MCP cannot find the workspace | Open the app once to create the workspace data |
+| MCP tools do not appear | Restart Claude / Cursor after editing the MCP config |
+| SQL, Redis or FiveCoding tab is missing | Desktop-only, hidden in the web app and VS Code |
+| FiveCoding cannot start an agent | Make sure `claude`, `codex` or `gemini` is on your `PATH` |
 
 </details>
 
 <br />
 
-## SQL client
+## 🔒 Privacy
 
-> Beta · desktop only
-
-<!-- Uncomment when screenshots/sql.png exists:
-<div align="center">
-  <img src="screenshots/sql.png" alt="FiveDollars SQL client" width="900" />
-</div>
--->
-
-A TablePlus-style database client inside the app: connect to **PostgreSQL, MySQL,
-SQLite, or SQL Server**, browse tables, views and indexes, and write SQL with
-dialect-aware autocomplete.
-
-- **Run and read.** Results in a grid, `EXPLAIN` rendered as a graph, and a query
-  history that keeps cached results.
-- **Edit like a spreadsheet.** Change cells in the result grid; edits are staged
-  and only applied when you commit them.
-- **Guard rails.** A confirmation step for dangerous statements: `DELETE` or
-  `UPDATE` without a `WHERE`, `DROP`, and friends.
-- **Process list.** Inspect running queries and kill the one holding the lock.
-- **Saved as one node.** The whole tab, connection plus every query sub-tab,
-  saves as a single node in your collection. Passwords never touch `data.json`.
-- **AI-assisted SQL.** Describe the query; the app drafts it with your schema and
-  indexes as context, warns when it looks expensive, and offers `EXPLAIN` before
-  anything runs.
-
-<br />
-
-## FiveCoding
-
-> Beta · desktop only
-
-<!-- Uncomment when screenshots/fivecoding.png exists:
-<div align="center">
-  <img src="screenshots/fivecoding.png" alt="FiveCoding agent cockpit" width="900" />
-</div>
--->
-
-**Up to 9 real terminals, side by side, running Claude Code, Codex, Gemini CLI,
-or any command.** Each one in its own folder, optionally on an isolated git
-worktree. A "maestro" Claude can open the others, dispatch tasks, and collect
-their reports through a local MCP.
-
-- **Real terminals.** A true PTY with the agent's original TUI: shortcuts,
-  `/commands`, and colors work just like your terminal.
-- **Isolated worktrees.** Several agents on the same repo, each on its own
-  branch. Nobody steps on anyone's work.
-- **Maestro & scouts.** One Claude pilots the cockpit: opens terminals, sends
-  instructions, collects results. A **Squad** panel shows who dispatched whom.
-- **Sessions that come back.** Closed the app? On reopen, every terminal resumes
-  the conversation where it left off, scrollback included.
-- **Cockpit in your collection.** Save the whole grid as a collection node and
-  reopen the same setup in one click.
-- **Live token meter and changes panel.** Tokens add up in real time, and each
-  pane's `git diff` sits right next to the terminal that produced it.
-- **Skills & plugins.** Browse and install Claude Code plugins without leaving
-  the app.
-- **FiveRemote.** Scan a QR code and drive the terminals from your phone on the
-  same Wi-Fi.
-
-Open it from the app header's "+" menu.
-
-<br />
-
-## AI in the app
-
-> Beta · desktop only
-
-FiveDollars uses the AI CLI you already have: `claude`, `codex`, or `gemini`.
-**No API key, no FiveDollars account, and nothing routed through our servers.**
-
-It can generate tests for a response, build a request from a plain-language
-description, write SQL with your schema as context, and draft diagram flows.
-Every result is shown as a preview first. The app never applies a change on its
-own, and secrets never enter the prompt, only variable names.
-
-<br />
-
-## MCP server
-
-`fivedollars-mcp` lets AI assistants such as Claude and Cursor read and run your
-saved requests and collections. Add it to your MCP configuration:
-
-```json
-{
-  "mcpServers": {
-    "fivedollars": {
-      "command": "npx",
-      "args": ["-y", "fivedollars-mcp"]
-    }
-  }
-}
-```
-
-Then ask things like:
-
-- "List my collections"
-- "Send the get-user request using staging"
-- "Import this OpenAPI spec into a collection" (`import_from_spec` also takes
-  Postman collections and raw cURL)
-- "Scan the routes in this repo and create the requests" (`import_from_source`
-  reads Express, Fastify, NestJS, and FastAPI handlers)
-- "Open three agents and dispatch this task" (cockpit tools drive FiveCoding)
-
-Anything an assistant creates lands in an **MCP inbox** for you to review before
-it touches your workspace. Everything runs locally.
-
-<br />
-
-## VS Code extension
-
-Same UI as the desktop app, embedded in VS Code, Cursor, VSCodium, and other Open
-VSX compatible editors. HTTP runs through the extension host: no CORS, no
-stripped headers.
-
-```bash
-code --install-extension LeandroDettmer.fivedollars     # VS Marketplace
-cursor --install-extension LeandroDettmer.fivedollars   # Open VSX
-```
-
-Then open the Command Palette and run `FiveDollars: Open`.
-
-<br />
-
-## Privacy
-
-- Collections and environments stay on your machine.
-- Requests go directly to the target URL, with no proxy in the middle.
-- AI runs through your local CLI. No prompt or response is sent to a FiveDollars server.
-- GitHub tokens are stored in the OS keychain; database passwords go to the app's
-  secret store, never into the workspace file.
-- MCP reads local workspace data only.
-- Optional telemetry can be disabled in settings.
-
-See [SECURITY.md](SECURITY.md) for the security policy and how to report a
-vulnerability.
-
-<br />
-
-## Troubleshooting
-
-| Issue | Solution |
-|---|---|
-| macOS reports the app is damaged | Run `xattr -cr /Applications/FiveDollars.app` |
-| MCP cannot find the workspace | Open the app at least once to create workspace data |
-| MCP tools do not appear | Restart Claude / Cursor after editing the MCP config |
-| SQL or FiveCoding tab is missing | Both are desktop-only and hidden in the web app and VS Code extension |
-| FiveCoding cannot start an agent | Make sure the CLI (`claude`, `codex`, `gemini`) is on your `PATH` |
+Your data stays on your machine. Requests go directly to the target URL. AI runs
+through your local CLI and secrets never enter the prompt, only variable names.
+GitHub tokens live in the OS keychain. Telemetry is optional and can be turned off
+in settings. See [SECURITY.md](SECURITY.md) to report a vulnerability.
 
 <br />
 
@@ -384,8 +290,8 @@ vulnerability.
 
 <div align="center">
 
-**[Download](https://fivedollars.dev/install)** · **[Web app](https://app.fivedollars.dev)** · **[Docs](https://fivedollars.dev/docs)** · **[Issues](https://github.com/LeandroDettmer/FiveDollars/issues)**
+**[Download](https://github.com/LeandroDettmer/FiveDollars/releases/latest)** · **[Web app](https://app.fivedollars.dev)** · **[Docs](https://fivedollars.dev/en/docs)** · **[Issues](https://github.com/LeandroDettmer/FiveDollars/issues)**
 
-<sub>Built with React, TypeScript, Tauri 2, and Rust · Local-first · Free</sub>
+<sub>Built with React, TypeScript, Tauri 2 and Rust · Local-first · Free</sub>
 
 </div>
