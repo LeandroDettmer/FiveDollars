@@ -1,9 +1,9 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/LeandroDettmer/FiveDollars/releases/download/v1.1.1/FiveDollars-windows.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSS8ya0FZZ3ZyTHpwSHJaM1hKNE56c3BmNWlFL2I2d24wNlRCYjdvMHFIM1NEbll6Vk0vcDBwWEdBWWZpWkh4RFJjbk9PbmNWMS9OZk9JVDgyRkNMbUQ0aUFFYXhqenc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA2OTA5CWZpbGU6Rml2ZURvbGxhcnNfMS4xLjFfeDY0LXNldHVwLmV4ZQpoYytPZnN2Zy9nMUt3LzFvRTduNzRYTk5ncDcyZzdUQTJRVk4vaWM1UlhNMUlPcHFTWnoybWxyaUdiM3VTbVJnVk1ydGt6bUg1QzlUU1hSTHNwenJCdz09Cg=="
+      "url": "https://github.com/LeandroDettmer/FiveDollars/releases/download/v1.1.2/FiveDollars-windows.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSS8ya0FZZ3ZyTDQxcU13QzlkczVHQ3B0ODc0RzEvK2R0djhYUkc1aG96a0I3aFVTRTY4L2tVYklmU1FWN05mbmFDSWhrTUYzclJsQkxUSGxyNFlkeDJWWHlITFAwcndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODUxMDU1CWZpbGU6Rml2ZURvbGxhcnNfMS4xLjJfeDY0LXNldHVwLmV4ZQpOZjl5Rk5zSDM5MXVSb2dBUUpkaVB4V1BNVVkzaDJQRm5ZMHdsKzU3VEJYdUd3U1RpQmt6d0IwcGxWNi9Pc2lJQk10SDkrSzNhT2pJbG9jb1JkYmhEZz09Cg=="
     }
   }
 }
