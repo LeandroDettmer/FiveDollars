@@ -1,9 +1,9 @@
 {
-  "version": "1.1.4",
+  "version": "1.1.5",
   "platforms": {
     "linux-x86_64": {
-      "url": "https://github.com/LeandroDettmer/FiveDollars/releases/download/v1.1.4/FiveDollars-linux.deb",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSS8ya0FZZ3ZyTHpYeXFyenVwelRrLzhkQk9MdnZXZEpBTldiaFV6YUhyYllFcEdEdHFWZkJ1TXVKd1Z0dktrek4wOVliS2dWc3dUbjNTb2orOVA5RmFtdVRVV3JwMXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc2NDcyCWZpbGU6Rml2ZURvbGxhcnNfMS4xLjRfYW1kNjQuZGViCm5iMEtDQjVnQm03RWcwYzAwc1BLWDRnYjJTcE8wK3pNd0xOajI4dWExblE4NUxnRlJwK1lTVjBvUGR5NjRZNnZDWkxmUFRDUXp4azd2K0hUZUR3b0RnPT0K"
+      "url": "https://github.com/LeandroDettmer/FiveDollars/releases/download/v1.1.5/FiveDollars-linux.deb",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSS8ya0FZZ3ZyTDYzaTVjd2hRNE1mQ2lZMzREZzd5dVN3dkx0MC9peVRtaWIzdEVVMTRsRUtUeHgyVWpsaVpvTUFlbjlCNmpEZCsycmxjQURsVHNnN0l0OWVHb001a2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODY3ODI3CWZpbGU6Rml2ZURvbGxhcnNfMS4xLjVfYW1kNjQuZGViCjB5em9pK3dhZEZPTWpkZjYvdWpOQXZjRzJFRFBvMVR4dmM2VTBUeHZOTXZwa0IrbHloWmJ0U3BNajJQVGx6MFpuVkJTRjZJaU9Fa3VVaXhOZFlHUENRPT0K"
     }
   }
 }
